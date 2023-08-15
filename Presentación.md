@@ -41,8 +41,9 @@ Nosotros usamos los diferentes sensores que nos ofrecen los dispositivos móvile
 
 //Descripción
 
-## Lukas Fernando Rodríguez Peláez 
+## Lukas Rodríguez Peláez 
 
 //Foto
-
+![Lukas-foto]("C:\Users\lukas\Downloads\IMG-20210328-WA0001.jpeg")
 //Descripción
+*Hola,soy Lukas Rodriguez, estudiante de Ingenieria de Sistemas de 8vo semestre. Me gusta la tecnologia, el deporte y viajar.
