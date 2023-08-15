@@ -23,7 +23,26 @@ Nosotros usamos los diferentes sensores que nos ofrecen los dispositivos móvile
 
 ## Juan Fernando Lesmes Castañeda
 
+![WhatsApp Image 2023-08-14 at 11 07 32 PM](https://github.com/ICM2330/PontiLive/assets/114972256/77decda7-6fa5-41a0-a34f-634afb07464a)
 
 
 * Estudiante de ingeniería de sistemas de 6to semestre de la Pontificia Universidad Javeriana
 * 
+
+## Gabriel Alejandro Martín Sanchez
+
+//Foto
+
+//Descripción
+
+## Moisés David Quintero Muñoz
+
+//Foto
+
+//Descripción
+
+## Lukas Fernando Rodríguez Peláez 
+
+//Foto
+
+//Descripción
