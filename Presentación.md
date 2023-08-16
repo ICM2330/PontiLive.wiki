@@ -29,17 +29,17 @@ Nosotros usamos los diferentes sensores que nos ofrecen los dispositivos móvile
 * Estudiante de ingeniería de sistemas de 6to semestre de la Pontificia Universidad Javeriana
 * 
 
-## Gabriel Alejandro Martín Sanchez
+## Gabriel Alejandro Martín Sánchez
 
-//Foto
+![d6d9549c-6656-4b5f-8c88-692f052829c2](https://github.com/ICM2330/PontiLive/assets/114639790/2ccc4db7-b2b5-47d8-b8ba-935418dc4c85)
 
-//Descripción
+* Estudiante de ingeniería de sistemas de 6to semestre de la Pontificia Universidad Javeriana
 
 ## Moisés David Quintero Muñoz
 
-//Foto
+![5a7537fb-3b2d-4a59-96bb-dd00fb0e749c](https://github.com/ICM2330/PontiLive/assets/114639790/6ba118bb-4d94-4a4f-b44f-729c49916e6c)
 
-//Descripción
+* Estudiante de ingeniería de sistemas de 6to semestre de la Pontificia Universidad Javeriana
 
 ## Lukas Rodríguez Peláez 
 
