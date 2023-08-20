@@ -43,6 +43,5 @@ Nosotros usamos los diferentes sensores que nos ofrecen los dispositivos móvile
 
 ## Lukas Rodríguez Peláez 
 
-![IMG-20210328-WA0001](https://github.com/ICM2330/PontiLive/assets/82339032/b77876d5-a3a7-46e0-be2a-d96925157ee1)
 
 *Hola,soy Lukas Rodriguez, estudiante de Ingenieria de Sistemas de 8vo semestre. Me gusta la tecnologia, el deporte y viajar.
